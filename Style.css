@@ -1,0 +1,185 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+
+}
+.kotak-cv{
+    background-color: #ffff;
+    width: 100;
+    max-width: 800px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 08);
+    position: relative;
+    border-radius: 4px;
+
+}
+.garis-atas{
+   display: flex;
+   align-items: center;
+   border-top: 2px solid #0c2d3a;
+   border-bottom: 2px solid #0c2d3a;
+   padding: 30px 50px;
+   margin-bottom: 20px;
+}
+.atas-cv{
+    display: flex;
+    align-items: flex-start;
+    padding: 30px 50px 20px 50px;
+    gap: 40px;
+}
+.profile-foto{
+    width: 500px;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+.teks-atas{
+    margin-top: 40px;
+}
+.teks-atas h1{
+    color: #0c2d3a;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+.teks-atas p{
+    color: #444;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+.kotak-informasi{
+    background-color: #fafbfc;
+    max-width: 700px;
+    margin: 0 40px auto;
+    border-radius: 16px;
+    padding: 40px;
+    display: flex;
+    gap: 35px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+.kolom-kiri{
+    flex: 1;
+}
+.kolom-kiri h2{
+    color: #0c2d3a;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+.kolom-kiri> h2:first-of-type{
+    margin-top: 0;
+}
+.tentang-saya p{
+    color: #444;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: justify;
+}
+.asal-sekolah h3{
+    margin-bottom: 15px;
+}
+.asal-sekolah p{
+    color: #444;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+.area-kontak{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15;
+    gap: 15px;
+    width: 100%;
+}
+.item-kontak{
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.ikon-kontak{
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 24px;
+}
+.teks-kontak h4{
+    margin: 0;
+    font-size: 18px;
+    color: black;
+}
+.teks-kontak p{
+    margin: 5px 0 0 0;
+}
+.kolom-kanan{
+    flex: 1.1;
+}
+.kolom-kanan h2{
+    color: #0c2d3a;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+.pengalaman-kerja{
+    list-style: none;
+    border-left: 2px solid #0c2d3a;
+    padding-left: 20px;
+    margin-left: 10px;
+}
+.item-pengalaman{
+    position: relative;
+    margin-bottom: 25px;
+}
+.titik-pengalaman{
+    position: absolute;
+    left: -26px;
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    background-color: #0c2d3a;
+    border-radius: 50%;
+}
+.rentang-tanggal{
+    font-weight: bold;
+}
+.kemampuan{
+     list-style: none;
+    border-left: 2px solid #0c2d3a;
+    padding-left: 20px;
+    margin-left: 10px;  
+}
+.item-kemampuan{
+   position: relative;
+   margin-bottom: 25px; 
+}
+.titik-kemampuan{
+    position: absolute;
+    left: -26px;
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    background-color: #0c2d3a;
+    border-radius: 50%;  
+}
+.bahasa{
+  margin-bottom: 15px;
+  font-weight: 6px;  
+}
